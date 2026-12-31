@@ -686,3 +686,10 @@ inset: 0;
 background-size: cover;
 background-position: center center;
 }
+
+/* ΚΑΤΕΒΑΣΜΑ ΤΟΥ ΕΠΑΝΩ ΜΕΡΟΥΣ */
+
+.card-content > header {
+padding-top: 65px !important;
+padding-bottom: 20px !important;
+}
