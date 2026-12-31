@@ -687,15 +687,17 @@ background-size: cover;
 background-position: center center;
 }
 
-/* ΚΑΤΕΒΑΣΜΑ ΤΟΥ ΕΠΑΝΩ ΜΕΡΟΥΣ */
+/* ΔΙΟΡΘΩΣΗ ΕΠΑΝΩ ΠΕΡΙΟΧΗΣ IPHONE */
 
-.card-content > header {
-padding-top: 65px !important;
-padding-bottom: 20px !important;
+.card-content {
+padding-top: env(safe-area-inset-top) !important;
 }
 
 .card-content > header {
-position: relative !important;
-top: 50px !important;
-margin-bottom: 50px !important;
+position: relative;
+top: 0 !important;
+margin-top: 0 !important;
+background: #5599df;
+color: white;
+opacity: 1;
 }
