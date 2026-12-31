@@ -666,8 +666,8 @@ touch-action: manipulation;
 
 /* ΔΙΟΡΘΩΣΗ ΕΠΑΝΩ ΜΕΡΟΥΣ */
 
-.demo-card header {
-padding-top: calc(20px + env(safe-area-inset-top));
+.demo-card {
+padding-top: env(safe-area-inset-top);
 }
 
 /* ΔΙΟΡΘΩΣΗ ΥΨΟΥΣ ΟΘΟΝΗΣ */
