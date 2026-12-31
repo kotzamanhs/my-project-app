@@ -693,3 +693,9 @@ background-position: center center;
 padding-top: 65px !important;
 padding-bottom: 20px !important;
 }
+
+.card-content > header {
+position: relative !important;
+top: 50px !important;
+margin-bottom: 50px !important;
+}
