@@ -662,3 +662,27 @@ button,
 .action {
 touch-action: manipulation;
 }
+
+
+/* ΔΙΟΡΘΩΣΗ ΕΠΑΝΩ ΜΕΡΟΥΣ */
+
+.demo-card header {
+padding-top: calc(20px + env(safe-area-inset-top));
+}
+
+/* ΔΙΟΡΘΩΣΗ ΥΨΟΥΣ ΟΘΟΝΗΣ */
+
+.demo-card {
+height: 100dvh;
+min-height: 100dvh;
+margin: 0;
+}
+
+/* ΦΟΝΤΟ ΠΛΗΡΟΥΣ ΟΘΟΝΗΣ */
+
+.fixed-background {
+position: absolute;
+inset: 0;
+background-size: cover;
+background-position: center center;
+}
